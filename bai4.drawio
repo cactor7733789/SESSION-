@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="3sb1RJvj7djFwW4qUkF9">
+    <mxGraphModel dx="1294" dy="840" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-9" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="X14Pm-TdESCLHRKFgjDf-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="360" />
+            </Array>
+            <mxPoint x="90" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-10" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="X14Pm-TdESCLHRKFgjDf-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="462" />
+              <mxPoint x="220" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-11" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="X14Pm-TdESCLHRKFgjDf-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="510" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-12" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="X14Pm-TdESCLHRKFgjDf-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-14" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="X14Pm-TdESCLHRKFgjDf-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Student" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;StudentID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ADDRESS" vertex="1">
+          <mxGeometry height="80" width="120" x="90" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Phường" vertex="1">
+          <mxGeometry height="60" width="100" x="170" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Số nhà&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="90" x="40" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Tỉnh" vertex="1">
+          <mxGeometry height="55" width="100" x="280" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-13" edge="1" parent="1" source="X14Pm-TdESCLHRKFgjDf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.675;exitY=1.013;exitDx=0;exitDy=0;exitPerimeter=0;" target="X14Pm-TdESCLHRKFgjDf-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="390" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X14Pm-TdESCLHRKFgjDf-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Quận&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="100" x="260" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
